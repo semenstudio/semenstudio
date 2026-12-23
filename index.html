@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111827">
+<meta name="description" content="Электрик Семён Studio — создаём мультфильмы и короткие анимационные видео на заказ для клиентов по всему миру.">
+<title>Электрик Семён Studio — мультфильмы на заказ</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#101827;--panel:#192538;--panel2:#223149;--orange:#ff922e;--yellow:#ffd166;--text:#f8fafc;--muted:#b7c2d2;--line:#ffffff18;--green:#77e0b5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#263b55 0,transparent 35%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:950;letter-spacing:-.5px;font-size:18px}.brand span{color:var(--orange)}nav{display:flex;gap:24px;color:var(--muted);font-size:14px}nav a:hover{color:white}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:13px;background:var(--orange);color:#24170b;font-weight:850;border:0;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn.ghost{background:#ffffff0d;border:1px solid var(--line);color:white}.btn.green{background:#27c889;color:#062c20}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:82px 0 70px}.eyebrow,.kicker{color:var(--yellow);font-size:12px;font-weight:900;letter-spacing:1.7px;text-transform:uppercase}.hero h1{font-size:clamp(43px,7vw,76px);line-height:1.02;letter-spacing:-3px;margin:17px 0}.hero h1 em{font-style:normal;color:var(--orange)}.hero p{max-width:590px;color:var(--muted);font-size:18px;margin:0 0 26px}.actions{display:flex;gap:12px;flex-wrap:wrap}.visual{min-height:370px;border:1px solid var(--line);border-radius:30px;background:radial-gradient(circle at 50% 35%,#52647b,#25354b 58%,#192538);display:grid;place-items:center;position:relative;overflow:hidden}.visual:before,.visual:after{content:"";position:absolute;border:1px solid #ffffff20;border-radius:50%;width:290px;height:290px}.visual:after{width:410px;height:410px}.mascot{font-size:clamp(130px,20vw,205px);filter:drop-shadow(0 20px 15px #0008);z-index:1}.spark{position:absolute;font-size:30px;color:var(--yellow)}.spark.a{top:40px;right:50px}.spark.b{bottom:45px;left:45px}.speech{position:absolute;bottom:25px;right:22px;background:#fff;color:#182235;padding:9px 14px;border-radius:12px;font-weight:850;z-index:2;transform:rotate(2deg)}
+section{padding:62px 0}.head{margin-bottom:25px}.head .kicker{color:var(--orange)}h2{font-size:clamp(29px,4vw,42px);letter-spacing:-1.3px;line-height:1.15;margin:7px 0 10px}.sub{color:var(--muted);max-width:680px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tile,.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px}.tile .emoji{font-size:34px}.tile h3{margin:10px 0 5px;font-size:19px}.tile p{margin:0;color:var(--muted);font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.step{background:#ffffff08;border:1px solid var(--line);border-radius:18px;padding:18px}.num{width:32px;height:32px;border-radius:10px;background:#ff922e20;color:var(--orange);display:grid;place-items:center;font-weight:900}.step b{display:block;margin:12px 0 4px}.step span{font-size:13px;color:var(--muted)}
+.order-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:22px;align-items:start}.order-aside{background:linear-gradient(145deg,#2d4058,#192538);border:1px solid var(--line);border-radius:24px;padding:27px}.order-aside .big{font-size:55px}.order-aside p{color:var(--muted)}.note{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:15px;margin-top:18px}
+form{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:25px;display:grid;gap:15px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:grid;gap:7px}.field.full{grid-column:1/-1}label{font-size:13px;font-weight:800;color:#e5eaf1}input,select,textarea{width:100%;border:1px solid #ffffff24;background:#111d2d;color:white;border-radius:11px;padding:12px 13px;font:inherit;font-size:14px;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--orange)}textarea{min-height:110px;resize:vertical}select option{background:#172337}.small{font-size:12px;color:var(--muted)}.form-msg{color:var(--green);font-size:13px;min-height:18px}
+.banner{background:linear-gradient(110deg,#ff922e,#ffd166);color:#24170b;border-radius:25px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:20px}.banner h2{margin:0 0 4px}.banner p{margin:0;color:#51391f}.banner .btn{background:#172336;color:white;white-space:nowrap}
+footer{padding:28px 0 40px;color:var(--muted);font-size:13px}.foot{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:15px}.foot b{color:white}
+@media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding:55px 0 35px;gap:25px}.visual{min-height:270px}.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.order-layout{grid-template-columns:1fr}.banner{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.wrap{width:min(100% - 28px,1120px)}.grid,.steps,.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.hero h1{letter-spacing:-2px}.visual{min-height:245px}form{padding:18px}.foot{flex-direction:column}}
+
+/* новое оформление */
+:root{--bg:#17143a;--panel:#231f52;--panel2:#2e2966;--orange:#ffb000;--yellow:#5ee7ff;--muted:#c9c6ea}
+body{background:var(--bg);font-family:Manrope,system-ui,sans-serif}
+h1,h2,h3,.brand{font-family:Unbounded,system-ui,sans-serif}
+.hero h1{font-size:clamp(34px,5.4vw,62px);letter-spacing:-1px;line-height:1.12}
+.hero h1 em{display:block}
+h2{font-size:clamp(25px,3.4vw,36px);letter-spacing:-.5px}
+.brand{font-size:15px}.btn{border-radius:40px}
+header .btn{box-shadow:none}
+.hero .btn:not(.ghost){box-shadow:0 6px 0 #a35f00}
+.visual{background:#3a2fd0;border:4px solid #fff;border-radius:36px;box-shadow:12px 12px 0 #ffb000}
+.speech{border-radius:18px 18px 4px 18px}
+.tile{border-width:2px;transition:border-color .2s}.tile:hover{border-color:var(--yellow)}
+.banner{background:var(--orange)}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+@media(max-width:600px){header .btn{display:none}header{justify-content:center}.visual{box-shadow:7px 7px 0 #ffb000}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<a class="brand" href="#top">⚡ ЭЛЕКТРИК <span>СЕМЁН STUDIO</span></a>
+<nav><a href="#services">Услуги</a><a href="#how">Как заказать</a><a href="#order">Заказать видео</a></nav>
+<a class="btn" href="#order">Оставить заявку <span>↗</span></a>
+</header>
+<main id="top">
+<div class="wrap hero">
+<div>
+<div class="eyebrow">AI animation studio · worldwide</div>
+<h1>Твоя идея.<br>Наш <em>мультфильм.</em></h1>
+<p>Создаём яркие мультфильмы и короткие анимационные видео по вашим идеям. Для YouTube, TikTok, Reels, подарков и личных проектов — для клиентов из любой страны.</p>
+<div class="actions"><a class="btn" href="#order">🎬 Заказать видео</a><a class="btn ghost" href="#services">Посмотреть услуги</a></div>
+<p class="small" style="margin-top:17px">🌍 Работаем с заказами со всего мира · Цена обсуждается индивидуально</p>
+</div>
+<div class="visual" aria-label="Мультяшный электрик Семён"><span class="spark a">✦</span><span class="spark b">⚡</span><div class="mascot">👨🏻‍🔧</div><div class="speech">Какую историю создадим?</div></div>
+</div>
+
+<section id="services"><div class="wrap">
+<div class="head"><div class="kicker">Что мы создаём</div><h2>Видео, которое рассказывает твою историю</h2><p class="sub">Опиши задумку — вместе превратим её в короткий мультфильм. Можно прийти даже с самой необычной идеей.</p></div>
+<div class="grid">
+<div class="tile"><div class="emoji">🎞️</div><h3>Мультфильмы на заказ</h3><p>Оригинальный сюжет, персонажи и анимационный ролик по вашей задумке.</p></div>
+<div class="tile"><div class="emoji">📱</div><h3>Shorts, Reels и TikTok</h3><p>Вертикальные короткие видео для социальных сетей.</p></div>
+<div class="tile"><div class="emoji">🎁</div><h3>Поздравительные видео</h3><p>Персональная история к дню рождения, празднику или особому событию.</p></div>
+<div class="tile"><div class="emoji">🧑‍🚀</div><h3>Персонажи и маскоты</h3><p>Придумываем мультяшных героев для личного проекта или бренда.</p></div>
+<div class="tile"><div class="emoji">💡</div><h3>Реклама в мульт-стиле</h3><p>Креативные анимационные ролики для товаров, услуг и небольших компаний.</p></div>
+<div class="tile"><div class="emoji">🗣️</div><h3>Озвучка и субтитры</h3><p>Обсудим язык, голос, музыку и оформление под вашу аудиторию.</p></div>
+</div>
+</div></section>
+
+<section id="how"><div class="wrap">
+<div class="head"><div class="kicker">Просто и понятно</div><h2>Как оформить заказ</h2><p class="sub">Заполните короткую заявку. Мы получим её в Telegram и обсудим детали, сроки и стоимость.</p></div>
+<div class="steps">
+<div class="step"><div class="num">1</div><b>Расскажите идею</b><span>Что должно происходить в вашем видео?</span></div>
+<div class="step"><div class="num">2</div><b>Выберите формат</b><span>Вертикальное или горизонтальное, длительность и стиль.</span></div>
+<div class="step"><div class="num">3</div><b>Обсудим детали</b><span>Уточним стоимость и сроки до начала работы.</span></div>
+<div class="step"><div class="num">4</div><b>Получите видео</b><span>После согласования создадим и передадим готовый ролик.</span></div>
+</div>
+</div></section>
+
+<section id="order"><div class="wrap">
+<div class="head"><div class="kicker">Начнём ваш проект</div><h2>Заказать мультфильм</h2><p class="sub">Заполните форму — она подготовит сообщение для отправки в Telegram. Цена рассчитывается индивидуально после обсуждения задачи.</p></div>
+<div class="order-layout">
+<div class="order-aside"><div class="big">⚡🎬</div><h3>Электрик Семён Studio</h3><p>Небольшая творческая студия анимационных видео. Работаем дистанционно с клиентами по всему миру.</p><p><b>Стоимость:</b><br>Обсуждается индивидуально — в зависимости от идеи, длительности, сложности и дополнительных пожеланий.</p></div>
+<form id="orderForm">
+<div class="fields">
+<div class="field"><label for="name">Ваше имя *</label><input id="name" name="name" placeholder="Как к вам обращаться?" required></div>
+<div class="field"><label for="country">Страна / часовой пояс</label><input id="country" name="country" placeholder="Например, Germany"></div>
+<div class="field"><label for="type">Что хотите заказать? *</label><select id="type" name="type" required><option value="">Выберите услугу</option><option>Мультфильм на заказ</option><option>YouTube Shorts / TikTok / Reels</option><option>Поздравительное видео</option><option>Персонаж / маскот</option><option>Рекламный ролик</option><option>Другое</option></select></div>
+<div class="field"><label for="duration">Желаемая длительность</label><select id="duration" name="duration"><option>До 15 секунд</option><option>15–30 секунд</option><option>30–60 секунд</option><option>Более 1 минуты</option><option>Пока не знаю</option></select></div>
+<div class="field"><label for="format">Формат видео</label><select id="format" name="format"><option>Вертикальный 9:16</option><option>Горизонтальный 16:9</option><option>Квадратный 1:1</option><option>Нужна рекомендация</option></select></div>
+<div class="field"><label for="language">Язык видео</label><input id="language" name="language" placeholder="Например, русский, английский"></div>
+<div class="field full"><label for="idea">Опишите вашу идею *</label><textarea id="idea" name="idea" placeholder="Персонажи, сюжет, настроение, примеры — расскажите всё, что уже придумали..." required></textarea></div>
+<div class="field full"><label for="extra">Ссылка на пример или дополнительные пожелания</label><input id="extra" name="extra" placeholder="Ссылка на видео, канал или референс (необязательно)"></div>
+</div>
+<button class="btn green" type="submit">Отправить заявку в Telegram ↗</button>
+<div class="small">Нажимая кнопку, вы откроете Telegram и сами отправите подготовленное сообщение. Форма не собирает и не хранит данные на сайте.</div>
+<div class="form-msg" id="formMsg" role="status"></div>
+</form>
+</div>
+</div></section>
+
+<section><div class="wrap"><div class="banner"><div><h2>Есть идея? Давайте оживим её! ⚡</h2><p>Расскажите, какой мультфильм вы хотите увидеть.</p></div><a class="btn" href="#order">Обсудить мой проект →</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><b>⚡ Электрик Семён Studio</b><br>Анимационные видео на заказ · Worldwide</div><div>© <span id="year"></span> Электрик Семён Studio</div></div></footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Telegram username, куда приходят заявки (без @).
+const TELEGRAM_USERNAME = "semenstudio";
+
+document.getElementById('orderForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const data = new FormData(this);
+  const lines = [
+    "Здравствуйте! Хочу заказать видео в Электрик Семён Studio.",
+    "",
+    "Имя: " + (data.get("name") || ""),
+    "Страна / часовой пояс: " + (data.get("country") || "Не указано"),
+    "Услуга: " + (data.get("type") || ""),
+    "Длительность: " + (data.get("duration") || ""),
+    "Формат: " + (data.get("format") || ""),
+    "Язык: " + (data.get("language") || "Не указан"),
+    "Идея: " + (data.get("idea") || ""),
+    "Дополнительно: " + (data.get("extra") || "Нет")
+  ];
+  const message = encodeURIComponent(lines.join("\n"));
+  if (TELEGRAM_USERNAME === "YOUR_TELEGRAM_USERNAME") {
+    document.getElementById('formMsg').textContent = "Форма готова. Перед запуском сайта укажите свой Telegram username в коде вместо YOUR_TELEGRAM_USERNAME.";
+    const copyText = lines.join("\n");
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(copyText);
+    return;
+  }
+  window.open("https://t.me/" + TELEGRAM_USERNAME + "?text=" + message, "_blank", "noopener");
+  document.getElementById('formMsg').textContent = "Telegram открыт. Проверьте сообщение и нажмите «Отправить».";
+});
+</script>
+</body>
+</html>
